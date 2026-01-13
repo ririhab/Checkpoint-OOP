@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+h3 {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 20px;
+  color: #2c3e50;
+}
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+.products button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.products button i {
+  margin-right: 8px;
+}
+.products button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+/*cart list*/
+ul {
+  max-width: 500px;
+  margin: auto;
+  padding: 0;
+  list-style: none;
+}
+li {
+  background: white;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.3s ease;
+}
+/*empty cart message*/
+.empty {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+/*buttons*/
+li button {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+li button:hover {
+  background: #c0392b;
+}
+/*animations*/
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*checkout button*/
+.checkout-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+#checkoutBtn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+#checkoutBtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+#checkoutBtn:hover:not(:disabled) {
+  background: #27ae60;
+}
